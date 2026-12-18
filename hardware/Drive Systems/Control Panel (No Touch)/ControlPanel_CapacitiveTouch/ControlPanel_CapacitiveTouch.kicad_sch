@@ -5616,7 +5616,7 @@
 				)
 			)
 		)
-		(property "MPN" "C160403"
+		(property "MPN" "C160389"
 			(at 233.68 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6377,7 +6377,7 @@
 				)
 			)
 		)
-		(property "MPN" "C160403"
+		(property "MPN" "C160389"
 			(at 233.68 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6859,7 +6859,7 @@
 				)
 			)
 		)
-		(property "MPN" "C160403"
+		(property "MPN" "C160389"
 			(at 233.68 44.45 0)
 			(hide yes)
 			(show_name no)

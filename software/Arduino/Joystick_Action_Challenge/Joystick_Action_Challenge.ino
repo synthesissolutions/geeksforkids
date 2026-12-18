@@ -32,6 +32,6 @@ void setTrigger() {
   // set trigger output HIGH for 1 ms (blocking)
   // trigger output is inverted to send falling edge to action challenge
   digitalWrite(PIN_ACTION_OUT, HIGH);
-  delay(1);
+  delay(100);
   digitalWrite(PIN_ACTION_OUT, LOW);
 }
